@@ -1,4 +1,0 @@
-requests
-yt-dlp
-pygame
-colorama
