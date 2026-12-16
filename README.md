@@ -1,14 +1,16 @@
-# Generador de QR
+# Karaoke
 
-Crea un código QR a partir de un enlace o un texto. Se puede cambiar el color, ponerle un logo al centro (con colores originales, gris, blanco y negro, dorado o un color que elijas) y un texto abajo.
+Busca una canción, descarga el audio y muestra la letra sincronizada mientras suena. Tiene dos versiones:
+
+- `karaoke_terminal.py`: la letra sale en colores en la terminal.
+- `karaoke_ventana.py`: la misma idea con ventana (tkinter), lista de resultados y botones de reproducir, pausar y detener.
+
+La letra viene de la API de lrclib.net. El audio se descarga con yt-dlp y se reproduce con pygame.
 
 ## Cómo usarlo
 
-```
-pip install -r requirements.txt
-python generador_qr.py
-```
+1. Instala FFmpeg en tu equipo.
+2. `pip install -r requirements.txt`
+3. Corre `python karaoke_terminal.py` o `python karaoke_ventana.py`.
 
-Pega el enlace, ponle nombre al archivo y, si quieres, la ruta de un logo. El QR se guarda como PNG en la misma carpeta.
-
-Un QR solo guarda texto o un enlace, no una foto ni un video. Para eso sube el archivo a algún sitio y usa el enlace.
+Es un proyecto de práctica. yt-dlp descarga desde YouTube, así que revisa sus términos de uso antes de usarlo.

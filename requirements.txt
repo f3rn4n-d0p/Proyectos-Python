@@ -1,2 +1,4 @@
-qrcode[pil]
-pillow
+requests
+yt-dlp
+pygame
+colorama
